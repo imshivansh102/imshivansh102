@@ -9,7 +9,7 @@
 
 - 💬 Ask me about **C++, Python, Javascript, SQL**
 
-- 📫 How to reach me **shivansh322262@gmail.com**
+- 📫 How to reach me **shivanshatwork18@gmail.com**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
